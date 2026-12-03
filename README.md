@@ -1,8 +1,8 @@
-# Sistem Perpustakaan C++
+# C++ Library System
 
-Proyek latihan pemrograman berorientasi objek. Program mendemonstrasikan pengelolaan buku, majalah, rak, dan anggota, termasuk proses peminjaman dan pengembalian. Kelas `Book` dan `Magazine` mewarisi antarmuka dari `Item`.
+An object-oriented programming exercise that models books, magazines, shelves, and library members. The program simulates borrowing and returning items. The `Book` and `Magazine` classes inherit from `Item`.
 
-Jalankan simulasi dari [Library.cpp](Library.cpp):
+Compile and run the simulation in [Library.cpp](Library.cpp):
 
 ```bash
 g++ -std=c++17 Library.cpp -o library
